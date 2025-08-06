@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/combined-footing-calculator/static/css/main.bfbb10ca.css",
+    "main.js": "/combined-footing-calculator/static/js/main.e4f9f2d3.js",
+    "index.html": "/combined-footing-calculator/index.html",
+    "main.bfbb10ca.css.map": "/combined-footing-calculator/static/css/main.bfbb10ca.css.map",
+    "main.e4f9f2d3.js.map": "/combined-footing-calculator/static/js/main.e4f9f2d3.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.bfbb10ca.css",
+    "static/js/main.e4f9f2d3.js"
+  ]
+}
